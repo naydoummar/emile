@@ -16,4 +16,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: generate_emails_windows
-          path: dist/generate_emails.exe
+          path: dist/generate_emails-v3.exe
