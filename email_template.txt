@@ -1,0 +1,16 @@
+Subject: Grade Summary - RCP-FRE-803-IMH2627
+
+Dear {name},
+
+Here is your current grade summary for the course:
+
+- Listening (Lsn): {lsn}
+- Speaking (Spk): {spk}
+- Reading (Rdg): {rdg}
+- Writing (Wrt): {wrt}
+- Overall Average: {avg}
+
+Please feel free to reach out if you have any questions.
+
+Best regards,
+Emile Choueiri
